@@ -1,0 +1,8 @@
+{
+  "name": "SIAG Core & World Architect",
+  "description": "Workbench tecnico per progettare ed esportare strutture dati per agenti di sviluppo videogiochi: game_logic.md, stats.json, enemies_ai.json e level_01.json.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
